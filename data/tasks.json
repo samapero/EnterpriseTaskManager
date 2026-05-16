@@ -1,0 +1,80 @@
+[
+    {
+        "user_id": "244b1abf-5ff0-461f-a351-0c88f4d742d8",
+        "title": "Complete Module 1",
+        "description": "Finish Baseline phase",
+        "priority": "Medium",
+        "status": "Completed",
+        "category": "General",
+        "tags": [],
+        "due_date": null,
+        "is_recurring": false,
+        "task_id": "13a97311-563c-4ff7-a0b4-7cea784dfe24",
+        "created_at": "2026-05-13T17:18:31.732851"
+    },
+    {
+        "user_id": "75705f6e-37c3-442f-9912-4c7602ac2e82",
+        "title": "project software",
+        "description": "",
+        "priority": "Medium",
+        "status": "In Progress",
+        "category": "General",
+        "tags": [],
+        "due_date": "2026-05-14",
+        "is_recurring": false,
+        "task_id": "c6428cba-e3a6-4102-950c-e4f6361bf4c4",
+        "created_at": "2026-05-13T22:16:29.188526"
+    },
+    {
+        "user_id": "75705f6e-37c3-442f-9912-4c7602ac2e82",
+        "title": "data",
+        "description": "",
+        "priority": "High",
+        "status": "Completed",
+        "category": "General",
+        "tags": [],
+        "due_date": "2026-05-15",
+        "is_recurring": false,
+        "task_id": "8b40a215-dd84-487e-88a3-12815f99a7af",
+        "created_at": "2026-05-13T22:36:39.113991"
+    },
+    {
+        "user_id": "244b1abf-5ff0-461f-a351-0c88f4d742d8",
+        "title": "Complete Module 1",
+        "description": "Finish Baseline phase",
+        "priority": "Medium",
+        "status": "Pending",
+        "category": "General",
+        "tags": [],
+        "due_date": null,
+        "is_recurring": false,
+        "task_id": "dd909d62-3a97-421e-a421-0a62cd21b868",
+        "created_at": "2026-05-16T04:12:33.946325"
+    },
+    {
+        "user_id": "ac2fac6f-b32d-4a0a-913a-1e996b54b99f",
+        "title": "project software",
+        "description": "",
+        "priority": "High",
+        "status": "Completed",
+        "category": "General",
+        "tags": [],
+        "due_date": "2026-05-16",
+        "is_recurring": false,
+        "task_id": "ea02a5d7-749e-4656-97ab-1fd6c99da9e0",
+        "created_at": "2026-05-16T11:07:59.543763"
+    },
+    {
+        "user_id": "ac2fac6f-b32d-4a0a-913a-1e996b54b99f",
+        "title": "data base task",
+        "description": "",
+        "priority": "Medium",
+        "status": "In Progress",
+        "category": "General",
+        "tags": [],
+        "due_date": "2026-05-19",
+        "is_recurring": false,
+        "task_id": "73124de2-aa4f-4890-b793-6ea04396a868",
+        "created_at": "2026-05-16T11:08:26.921244"
+    }
+]
